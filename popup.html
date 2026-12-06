@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Text Meaning Extractor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="popup-header">
+      <h1>AI Text Extractor</h1>
+      <p>Get AI-powered explanations for any text</p>
+    </div>
+    
+    <div class="popup-content">
+      <div class="config-section">
+        <label for="apiKey">Google AI Studio API Key:</label>
+        <div class="input-group">
+          <input type="password" id="apiKey" placeholder="Enter your API key">
+          <button id="toggleKey" class="toggle-btn" title="Show/Hide API Key">👁️</button>
+        </div>
+        <div class="help-text">
+          <a href="https://makersuite.google.com/app/apikey" target="_blank">Get your free API key</a>
+        </div>
+      </div>
+      
+      <div class="actions">
+        <button id="saveKey" class="btn-primary">Save API Key</button>
+        <button id="testKey" class="btn-secondary">Test Connection</button>
+      </div>
+      
+      <div class="status" id="status"></div>
+      
+      <div class="usage-section">
+        <h3>How to use:</h3>
+        <ul>
+          <li>Select any text on a webpage</li>
+          <li>Right-click and choose "Explain with AI"</li>
+          <li>Or use keyboard shortcut: <kbd>Ctrl+Shift+E</kbd></li>
+          <li>View explanation in the right panel</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

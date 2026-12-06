@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "AI Text Meaning Extractor",
+  "version": "1.0.0",
+  "description": "Select text on any webpage and get AI-powered explanations in a right-side panel",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "contextMenus",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Text Meaning Extractor"
+  },
+  "icons": {
+    "16": "icons/ai-search.png",
+    "48": "icons/ai-search.png",
+    "128": "icons/ai-search.png"
+  }
+}
